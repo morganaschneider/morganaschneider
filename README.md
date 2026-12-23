@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**morganaschneider/morganaschneider** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Morgana 👋
 
-Here are some ideas to get you started:
+**Systems Analysis and Development Student | Front-End Web Developer in the making**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### About Me
+I'm a Brazilian Systems Analysis and Development student focused on front-end web development. I enjoy learning by building real projects from scratch, turning concepts into clean, functional interfaces.
+
+### Tech Stack & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,vscode" alt="Tech Stack" />
+</p>
+
+### Currently Learning
+* Responsive Web Design & Modern CSS (Flexbox, Grid)
+* JavaScript, TypeScript, and React
+
+### Goals
+* Build practical projects to solidify my web development foundation
+* Land an internship or entry-level role as a Software Developer
+* Contribute to open-source communities
